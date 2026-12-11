@@ -1,9 +1,12 @@
 # app-ads.txt for Divine Developers / IPO Radar (com.iporadar.app)
 # Must be served at https://112103.github.io/app-ads.txt (root of the Play listing's website domain).
-# Draft 11 Dec 2026. Add AppLovin, Liftoff, Mintegral, InMobi and Meta lines when their accounts give them.
+# Published 11 Dec 2026 (Google + Unity). Meta added locally 11 Dec. Still to add: AppLovin, Liftoff, Mintegral, InMobi.
 
 # Google AdMob
 google.com, pub-9843423552277714, DIRECT, f08c47fec0942fa0
+
+# Meta Audience Network (business ID; Meta docs: property, business or app ID may be used)
+facebook.com, 1469626764714795, RESELLER, c3e20eee3f780d68
 
 # Unity Ads (from Unity Dashboard > Monetization > Settings > App-ads.txt, 11 Dec 2026)
 unity.com, 167135342, DIRECT, 96cabb5fbdde37a7
